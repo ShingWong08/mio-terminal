@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/icon.svg" alt="Mio Terminal" width="88">
+<img src="docs/images/sticker/icon.svg" alt="Mio Terminal" width="120">
 
 # Mio Terminal
 
@@ -8,10 +8,10 @@ ARM64 Android 手機用的終端機。它透過「無線偵錯」連回手機自
 
 [English](README.md) · **繁體中文**
 
-[![Release](https://img.shields.io/github/v/release/ShingWong08/mio-terminal?style=flat-square&label=release)](https://github.com/ShingWong08/mio-terminal/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ShingWong08/mio-terminal/total?style=flat-square&logo=github)](https://github.com/ShingWong08/mio-terminal/releases)
-[![License](https://img.shields.io/github/license/ShingWong08/mio-terminal?style=flat-square)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-11%2B%20%C2%B7%20arm64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](#下載)
+[![Release: latest](docs/images/sticker/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads: APK](docs/images/sticker/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
+[![License: MIT](docs/images/sticker/license.svg)](LICENSE)
+[![Android 11+, arm64-v8a](docs/images/sticker/android.svg)](#下載)
 
 [下載](#下載) · [使用](#使用) · [從原始碼編譯](#從原始碼編譯) · [設計說明](docs/DESIGN.md)
 

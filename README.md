@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/icon.svg" alt="Mio Terminal" width="88">
+<img src="docs/images/sticker/icon.svg" alt="Mio Terminal" width="120">
 
 # Mio Terminal
 
@@ -9,10 +9,10 @@ runs with adb's `shell` permissions. It needs neither a computer nor root.
 
 **English** · [繁體中文](README_zh_Hant.md)
 
-[![Release](https://img.shields.io/github/v/release/ShingWong08/mio-terminal?style=flat-square&label=release)](https://github.com/ShingWong08/mio-terminal/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ShingWong08/mio-terminal/total?style=flat-square&logo=github)](https://github.com/ShingWong08/mio-terminal/releases)
-[![License](https://img.shields.io/github/license/ShingWong08/mio-terminal?style=flat-square)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-11%2B%20%C2%B7%20arm64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](#download)
+[![Release: latest](docs/images/sticker/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads: APK](docs/images/sticker/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
+[![License: MIT](docs/images/sticker/license.svg)](LICENSE)
+[![Android 11+, arm64-v8a](docs/images/sticker/android.svg)](#download)
 
 [Download](#download) · [Usage](#usage) · [Build from source](#build-from-source) · [Design notes](docs/DESIGN.md)
 

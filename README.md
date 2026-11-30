@@ -70,12 +70,6 @@ Android turns Wireless debugging off after a reboot or a Wi-Fi change. Under Set
 Wireless debugging on by itself** grants the app `WRITE_SECURE_SETTINGS` through the current adb connection, so it
 can switch it back on before connecting.
 
-**Coming from Self-ADB Terminal**
-
-> [!IMPORTANT]
-> Mio Terminal was called Self-ADB Terminal and now has a new application ID, `dev.shingwong08.mioterminal`.
-> Android installs it as a separate app: pair again, and uninstall the old one when you no longer need it.
-
 ## Usage
 
 **Run adb from the local shell.** `adb` is on the `PATH` of every tab and talks to the app's own server, so

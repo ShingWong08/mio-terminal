@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/readme/icon.svg" alt="Mio Terminal" width="120">
+<img src="docs/images/readme/icon.svg" alt="Mio Terminal" width="160">
 
 # Mio Terminal
 

@@ -9,10 +9,10 @@ runs with adb's `shell` permissions. It needs neither a computer nor root.
 
 **English** · [繁體中文](README_zh_Hant.md)
 
-[![Release: latest](docs/images/readme/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
-[![Downloads: APK](docs/images/readme/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
-[![License: MIT](docs/images/readme/license.svg)](LICENSE)
-[![Android 11+, arm64-v8a](docs/images/readme/android.svg)](#download)
+[![Release](docs/images/readme/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads](docs/images/readme/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
+[![MIT License](docs/images/readme/license.svg)](LICENSE)
+[![Android 11+, ARM64](docs/images/readme/android.svg)](#download)
 
 [Download](#download) · [Usage](#usage) · [Build from source](#build-from-source) · [Design notes](docs/DESIGN.md)
 

@@ -8,10 +8,10 @@ ARM64 Android 手機用的終端機。它透過「無線偵錯」連回手機自
 
 [English](README.md) · **繁體中文**
 
-[![Release](docs/images/readme/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
-[![Downloads](docs/images/readme/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
-[![MIT License](docs/images/readme/license.svg)](LICENSE)
-[![Android 11+, ARM64](docs/images/readme/android.svg)](#下載)
+[![Release](https://img.shields.io/badge/Release-FF8FC4?style=for-the-badge)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads](https://img.shields.io/badge/Downloads-7CC4FF?style=for-the-badge)](https://github.com/ShingWong08/mio-terminal/releases)
+[![MIT License](https://img.shields.io/badge/MIT%20License-FFD166?style=for-the-badge)](LICENSE)
+[![Android 11+, ARM64](https://img.shields.io/badge/Android%2011%2B%20%C2%B7%20ARM64-7BE0B0?style=for-the-badge)](#下載)
 
 [下載](#下載) · [使用](#使用) · [從原始碼編譯](#從原始碼編譯) · [設計說明](docs/DESIGN.md)
 

@@ -1,0 +1,26 @@
+# Every version used by the build lives here; Dependabot opens weekly PRs against this file.
+[versions]
+agp = "9.5.3"
+kotlin = "2.4.21"
+coreKtx = "1.19.1"
+appcompat = "1.8.0"
+activityKtx = "1.13.0"
+material = "1.14.0"
+coroutines = "1.11.0"
+junit = "4.13.2"
+orgJson = "20260814"
+
+[libraries]
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+androidx-activity-ktx = { module = "androidx.activity:activity-ktx", version.ref = "activityKtx" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+# Test only: android.jar's org.json is a stub on the JVM.
+junit = { module = "junit:junit", version.ref = "junit" }
+org-json = { module = "org.json:json", version.ref = "orgJson" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+# Not applied: AGP 9 compiles Kotlin itself. Declaring it pins the Kotlin compiler version.
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }

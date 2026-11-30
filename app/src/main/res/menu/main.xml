@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Groups are separated by dividers (MenuCompat.setGroupDividerEnabled). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_terminal">
+        <item
+            android:id="@+id/action_paste"
+            android:icon="@drawable/ic_paste"
+            android:title="@string/menu_paste" />
+        <item
+            android:id="@+id/action_reset"
+            android:icon="@drawable/ic_refresh"
+            android:title="@string/menu_reset" />
+        <item
+            android:id="@+id/action_close_tab"
+            android:icon="@drawable/ic_close"
+            android:title="@string/menu_close_tab" />
+    </group>
+    <group android:id="@+id/group_connection">
+        <item
+            android:id="@+id/action_wireless"
+            android:icon="@drawable/ic_wifi"
+            android:title="@string/menu_wireless" />
+        <item
+            android:id="@+id/action_adb_status"
+            android:icon="@drawable/ic_info"
+            android:title="@string/menu_adb_status" />
+    </group>
+    <group android:id="@+id/group_app">
+        <item
+            android:id="@+id/action_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/menu_settings" />
+        <item
+            android:id="@+id/action_diagnostics"
+            android:icon="@drawable/ic_bug"
+            android:title="@string/menu_diagnostics" />
+    </group>
+    <group android:id="@+id/group_exit">
+        <item
+            android:id="@+id/action_exit"
+            android:icon="@drawable/ic_exit"
+            android:title="@string/menu_exit" />
+    </group>
+</menu>

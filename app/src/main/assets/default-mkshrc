@@ -1,0 +1,12 @@
+# Mio Terminal: read by every interactive local shell ($ENV). Edit freely.
+# mio-terminal-default-rc 2
+[ -r /system/etc/mkshrc ] && . /system/etc/mkshrc
+
+# Short prompt: ~ for the home directory, the exit status when it is not 0.
+PS1='${|
+	local e=$? d=${PWD:-?}
+	[[ $d = "$HOME"* ]] && d=\~${d#"$HOME"}
+	(( e )) && REPLY+="$e|"
+	REPLY+="$d \$ "
+	return $e
+}'

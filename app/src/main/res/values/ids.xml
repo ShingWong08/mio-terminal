@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A label's own font, kept while the interface font replaces it (UiFont). -->
+    <item name="ui_font_original" type="id" />
+</resources>

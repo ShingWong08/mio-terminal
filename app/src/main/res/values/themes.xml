@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fallback palette (Android 11 has no dynamic color); Material You replaces it on 12+. -->
+    <style name="Theme.MioTerminal" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/seed_primary</item>
+        <item name="colorOnPrimary">@color/seed_on_primary</item>
+        <item name="colorPrimaryContainer">@color/seed_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/seed_on_primary_container</item>
+        <item name="colorSecondary">@color/seed_secondary</item>
+        <item name="colorOnSecondary">@color/seed_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/seed_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/seed_on_secondary_container</item>
+        <item name="android:colorBackground">@color/seed_surface</item>
+        <item name="colorSurface">@color/seed_surface</item>
+        <item name="colorOnSurface">@color/seed_on_surface</item>
+    </style>
+</resources>

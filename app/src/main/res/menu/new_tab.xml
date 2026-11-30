@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_new_adb_shell"
+        android:title="@string/menu_new_adb_shell" />
+    <item
+        android:id="@+id/action_new_local_shell"
+        android:title="@string/menu_new_local_shell" />
+    <item
+        android:id="@+id/action_new_logcat"
+        android:title="@string/menu_new_logcat" />
+</menu>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Mio Terminal</string>
+
+    <string name="title_local_shell">Local shell</string>
+    <string name="title_adb_shell" translatable="false">adb shell</string>
+    <string name="title_logcat" translatable="false">logcat</string>
+
+    <!-- Connection status -->
+    <string name="status_connected">adb connected</string>
+    <string name="status_offline">Not connected</string>
+    <string name="status_working">Connecting…</string>
+    <string name="status_pairing">Pairing…</string>
+    <string name="offline_no_adb">adb is unavailable</string>
+    <string name="offline_no_wifi">Not on Wi-Fi (Wireless debugging needs Wi-Fi)</string>
+    <string name="offline_wireless_off">Wireless debugging is off</string>
+    <string name="offline_not_paired">Not paired yet, or the pairing was revoked</string>
+    <string name="offline_failed">Connection failed</string>
+    <string name="working_starting">Starting adb…</string>
+    <string name="working_enabling">Turning on Wireless debugging…</string>
+    <string name="working_searching">Looking for Wireless debugging…</string>
+    <string name="working_connecting">Connecting…</string>
+    <string name="working_pairing">Pairing…</string>
+    <string name="local_fallback">Using the local shell: %1$s</string>
+    <string name="action_setup">Set up</string>
+
+    <!-- Menus -->
+    <string name="cd_new_tab">New tab</string>
+    <string name="cd_more">More options</string>
+    <string name="menu_new_adb_shell">adb shell</string>
+    <string name="menu_new_local_shell">Local shell</string>
+    <string name="menu_new_logcat">adb logcat</string>
+    <string name="menu_paste">Paste</string>
+    <string name="menu_wireless">Wireless debugging</string>
+    <string name="menu_reset">Reset terminal</string>
+    <string name="menu_close_tab">Close tab</string>
+    <string name="menu_adb_status">adb status</string>
+    <string name="menu_diagnostics">Diagnostics</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_exit">Close all and exit</string>
+    <string name="action_copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Exit -->
+    <string name="exit_title">Exit Mio Terminal?</string>
+    <plurals name="exit_message">
+        <item quantity="one">This closes %d running terminal and stops adb.</item>
+        <item quantity="other">This closes %d running terminals and stops adb.</item>
+    </plurals>
+    <string name="exit_confirm">Exit</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="sec_appearance">Appearance</string>
+    <string name="set_ui_colors">App colors</string>
+    <string name="opt_ui_terminal">Follow terminal</string>
+    <string name="set_bold_bright">Bold text in bright colors</string>
+    <string name="sec_colors">Custom colors</string>
+    <string name="color_foreground">Foreground</string>
+    <string name="color_background">Background</string>
+    <string name="color_cursor">Cursor</string>
+    <string name="color_selection">Selection</string>
+    <string name="color_from_theme">From the theme</string>
+    <string name="color_ansi">ANSI colors</string>
+    <string name="color_ansi_summary">color0–color15: tap one to change it</string>
+    <string name="colors_reset">Reset custom colors</string>
+    <string name="color_hex">Hex color</string>
+    <string name="color_reset">Use theme</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturation</string>
+    <string name="color_lightness">Lightness</string>
+    <string name="sec_text">Text</string>
+    <string name="set_font">Font</string>
+    <string name="font_imported">Font imported</string>
+    <string name="font_not_mono">Imported, but this font is not monospaced: columns may not line up</string>
+    <string name="font_import_failed">That file is not a usable font</string>
+    <string name="set_font_size">Font size</string>
+    <string name="set_line_spacing">Line spacing</string>
+    <string name="sec_cursor">Cursor</string>
+    <string name="set_cursor_shape">Shape</string>
+    <string name="opt_block">Block</string>
+    <string name="opt_beam">Beam</string>
+    <string name="opt_underline">Underline</string>
+    <string name="set_cursor_blink">Blink</string>
+    <string name="set_cursor_blink_summary">Stops after 15 s without typing, to save power</string>
+    <string name="sec_layout">Layout</string>
+    <string name="set_tab_bar">Tab bar</string>
+    <string name="opt_top">Top</string>
+    <string name="opt_bottom">Bottom</string>
+    <string name="set_padding">Padding</string>
+    <string name="set_show_keys">Extra keys row</string>
+    <string name="set_keys_layout">Edit extra keys</string>
+    <string name="keys_help">One line per row (up to 3). Named keys: %1$s. Anything else is typed as text; put text with spaces in \"quotes\", and use \\n for Enter, e.g. \"ls -la\\n\".</string>
+    <string name="keys_reset">Default</string>
+    <string name="sec_behavior">Behavior</string>
+    <string name="set_scrollback">Scrollback lines</string>
+    <string name="set_scrollback_summary">For new tabs. About 0.7 MB per 1,000 lines on a phone-wide screen.</string>
+    <string name="set_copy_on_select">Copy on select</string>
+    <string name="set_bell">Bell</string>
+    <string name="opt_none">None</string>
+    <string name="opt_vibrate">Vibrate</string>
+    <string name="opt_visual">Flash</string>
+    <string name="set_haptics">Key haptics</string>
+    <string name="set_keep_screen_on">Keep screen on</string>
+    <string name="set_confirm_exit">Confirm before exit</string>
+    <string name="sec_connection">Connection</string>
+    <string name="set_auto_connect">Connect adb on launch</string>
+    <string name="set_auto_connect_summary">Turn off to save power if you mostly use the local shell</string>
+    <string name="set_auto_enable">Turn Wireless debugging on by itself</string>
+    <string name="set_auto_enable_granted">Allowed (WRITE_SECURE_SETTINGS granted)</string>
+    <string name="set_auto_enable_missing">Not allowed. Tap to allow (needs an adb connection).</string>
+    <string name="set_auto_enable_need_connection">Connect adb first</string>
+    <string name="sec_advanced">Advanced</string>
+    <string name="set_edit_config">Edit the config file</string>
+    <string name="set_reset">Reset all settings</string>
+    <string name="reset_confirm">Every setting goes back to its default and the config file is rewritten.</string>
+    <string name="sec_about">About</string>
+    <string name="about_version">Version %1$s · adb %2$s</string>
+    <string name="about_licenses">Open-source licenses</string>
+    <string name="licenses_text">Mio Terminal is released under the MIT License.\n\nThe bundled adb is built from AOSP by ShingWong08/adb-for-arm64 and is licensed under the Apache License 2.0 and the licenses of its dependencies. Their full texts are in the APK under assets/licenses/adb/.\n\nIcons: Material Icons (Apache License 2.0).</string>
+
+    <!-- Config editor -->
+    <string name="editor_save">Save</string>
+    <string name="editor_saved">Saved and applied</string>
+    <string name="editor_warnings">Saved, with problems</string>
+    <string name="editor_discard">Discard your changes?</string>
+    <string name="editor_discard_yes">Discard</string>
+
+    <!-- Auto-enable -->
+    <string name="auto_title">Turn on Wireless debugging automatically?</string>
+    <string name="auto_message">Android turns Wireless debugging off after a reboot or when Wi-Fi changes. With your permission the app grants itself WRITE_SECURE_SETTINGS through adb, so it can switch Wireless debugging back on and connect by itself whenever you open it. You can revoke this any time with: pm revoke dev.shingwong08.mioterminal android.permission.WRITE_SECURE_SETTINGS</string>
+    <string name="auto_allow">Allow</string>
+    <string name="auto_not_now">Not now</string>
+    <string name="auto_granted">Done: the app will turn Wireless debugging on by itself</string>
+    <string name="auto_failed">Could not grant the permission</string>
+
+    <!-- Setup sheet -->
+    <string name="sheet_title">Wireless debugging</string>
+    <string name="sheet_step_enable">1  Turn on Wireless debugging</string>
+    <string name="sheet_step_enable_body">Connect to Wi-Fi, then in Developer options turn on Wireless debugging. (Developer options: Settings → About phone → Software information → tap Build number 7 times.)</string>
+    <string name="sheet_open_settings">Open Developer options</string>
+    <string name="sheet_step_pair">2  Pair (only once)</string>
+    <string name="sheet_step_pair_body">Tap “Pair device with pairing code” on the Wireless debugging page. A notification from this app pops up: type the 6-digit code into it.</string>
+    <string name="sheet_pair_notification">Pair with a notification</string>
+    <string name="sheet_pair_manual_body">Or, with split screen, enter the port and code here:</string>
+    <string name="sheet_port">Pairing port</string>
+    <string name="sheet_code">Pairing code</string>
+    <string name="sheet_pair">Pair</string>
+    <string name="sheet_step_connect">3  Connect</string>
+    <string name="sheet_connect">Connect and open adb shell</string>
+    <string name="sheet_auto_enable">Allow turning Wireless debugging on automatically</string>
+    <string name="sheet_bad_port">Enter the port shown in the pairing dialog</string>
+    <string name="sheet_bad_code">6 digits</string>
+    <string name="pairing_started">Pairing helper started: open “Pair device with pairing code”</string>
+    <string name="pairing_no_notifications">Notifications are off, so pair with the fields below instead</string>
+
+    <!-- Pairing notification -->
+    <string name="channel_pairing">Pairing</string>
+    <string name="channel_sessions">Running sessions</string>
+    <string name="pair_title">Pair Wireless debugging</string>
+    <string name="pair_searching">In Wireless debugging, tap “Pair device with pairing code”, then type the 6-digit code here.</string>
+    <string name="pair_found">Pairing service found (port %1$d). Type the 6-digit code.</string>
+    <string name="pair_input_label">6-digit code</string>
+    <string name="pair_action_enter">Enter code</string>
+    <string name="pair_action_settings">Developer options</string>
+    <string name="pair_action_stop">Stop</string>
+    <string name="pair_bad_input">Type the 6-digit code (or “port code”).</string>
+    <string name="pair_no_port">Pairing service not found yet. Keep the pairing dialog open, or type “port code”.</string>
+    <string name="pair_pairing">Pairing with port %1$d…</string>
+    <string name="pair_failed">Pairing failed: %1$s. Check the code and try again.</string>
+    <string name="pair_connecting">Paired. Connecting…</string>
+    <string name="pair_paired_not_connected">Paired, but could not connect yet. Open the app to retry.</string>
+    <string name="pair_done">Paired and connected. Open the app to use adb shell.</string>
+
+    <!-- Sessions -->
+    <plurals name="sessions_running">
+        <item quantity="one">%d session</item>
+        <item quantity="other">%d sessions</item>
+    </plurals>
+    <string name="action_exit_all">Exit all</string>
+
+    <string name="status_preparing">Preparing adb…</string>
+    <string name="status_adb_linker">adb %1$s · loaded via linker</string>
+    <string name="status_adb_direct">adb %1$s · bundled copy</string>
+    <string name="status_adb_missing">adb unavailable</string>
+    <string name="adb_mode_linker">updatable copy, loaded via /system/bin/linker64</string>
+    <string name="adb_mode_direct">bundled copy in the APK (the linker could not load the updatable copy)</string>
+    <string name="adb_status_mode">Mode: %1$s</string>
+    <string name="adb_status_version">Version: %1$s</string>
+    <string name="adb_status_path">Path: %1$s</string>
+    <string name="adb_status_linker_error">Linker error:\n%1$s</string>
+    <string name="adb_status_connection">Connection: %1$s</string>
+
+    <string name="session_exited">[Process exited with code %1$d]</string>
+    <string name="session_killed">[Process killed by signal %1$d]</string>
+    <string name="session_start_failed">[Could not start the program: %1$s]</string>
+    <string name="session_startup_failed">[Start-up failed after step %1$d (%2$s), errno %3$d]</string>
+    <string name="session_startup_stuck">[Start-up has been stuck for 5 s after step %1$d of 9 (%2$s); see Diagnostics]</string>
+    <string name="session_press_any_key">[Press any key to start again; long-press the tab to close it]</string>
+    <string name="font_custom_name">Custom: %1$s</string>
+    <string name="font_default">Default (system monospace)</string>
+    <string name="font_import_custom">Import a custom font (.ttf / .otf)…</string>
+    <string name="set_auto_pair">Auto pair</string>
+    <string name="set_auto_pair_summary">When connecting finds no pairing, start the pairing helper by itself</string>
+    <string name="set_padding_summary">Space around the text, on all four sides</string>
+    <string name="set_ui_font">Interface font</string>
+    <string name="set_ui_font_scale">Interface text size</string>
+    <string name="set_ui_font_scale_summary">Tabs, menus, settings and dialogs; the terminal has its own size</string>
+    <string name="ui_font_default">Default (system font)</string>
+    <string name="ui_font_terminal">Same as the terminal font</string>
+</resources>

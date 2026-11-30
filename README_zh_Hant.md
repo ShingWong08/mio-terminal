@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/sticker/icon.svg" alt="Mio Terminal" width="120">
+<img src="docs/images/readme/icon.svg" alt="Mio Terminal" width="120">
 
 # Mio Terminal
 
@@ -8,10 +8,10 @@ ARM64 Android 手機用的終端機。它透過「無線偵錯」連回手機自
 
 [English](README.md) · **繁體中文**
 
-[![Release: latest](docs/images/sticker/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
-[![Downloads: APK](docs/images/sticker/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
-[![License: MIT](docs/images/sticker/license.svg)](LICENSE)
-[![Android 11+, arm64-v8a](docs/images/sticker/android.svg)](#下載)
+[![Release: latest](docs/images/readme/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads: APK](docs/images/readme/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
+[![License: MIT](docs/images/readme/license.svg)](LICENSE)
+[![Android 11+, arm64-v8a](docs/images/readme/android.svg)](#下載)
 
 [下載](#下載) · [使用](#使用) · [從原始碼編譯](#從原始碼編譯) · [設計說明](docs/DESIGN.md)
 
@@ -32,9 +32,10 @@ ARM64 Android 手機用的終端機。它透過「無線偵錯」連回手機自
 
 ## 下載
 
-正式版會放在 [GitHub Releases](https://github.com/ShingWong08/mio-terminal/releases)。目前仍未發佈，請先[從原始碼編譯 APK](#從原始碼編譯)，再用 `adb install -r app-release.apk` 安裝，或者把檔案複製到手機直接打開。
+正式版會放在 [GitHub Releases](https://github.com/ShingWong08/mio-terminal/releases)。Mio Terminal 沒有上架 Google Play。
 
-Mio Terminal 沒有上架 Google Play。
+> [!NOTE]
+> 目前仍未發佈任何版本。在此之前，請先[從原始碼編譯 APK](#從原始碼編譯)，再用 `adb install -r app-release.apk` 安裝，或者把檔案複製到手機直接打開。
 
 | 需要 | 原因 |
 | --- | --- |
@@ -53,7 +54,8 @@ Android 重新開機或轉換 Wi-Fi 後會關掉無線偵錯。在「設定 → 
 
 **從 Self-ADB Terminal 轉過來**
 
-Mio Terminal 以前叫 Self-ADB Terminal，現在換了新的 application ID `dev.shingwong08.mioterminal`。Android 會把它當成另一個 App 安裝：要重新配對一次，舊版不再需要時可以自行解除安裝。
+> [!IMPORTANT]
+> Mio Terminal 以前叫 Self-ADB Terminal，現在換了新的 application ID `dev.shingwong08.mioterminal`。Android 會把它當成另一個 App 安裝：要重新配對一次，舊版不再需要時可以自行解除安裝。
 
 ## 使用
 
@@ -63,6 +65,9 @@ Mio Terminal 以前叫 Self-ADB Terminal，現在換了新的 application ID `de
 adb devices
 adb shell dumpsys battery
 ```
+
+> [!WARNING]
+> 指令以 adb 的 `shell` 權限執行，可以停用或移除你帳戶裏的系統 App（`pm disable-user`、`pm uninstall --user 0`），也可以修改系統設定（`settings put`）。執行前請先確定指令的作用。
 
 **用文字檔設定。** 「設定」頁和 `~/.config/mio-terminal/terminal.conf` 是同一份設定，檔案裏每個選項都附有說明。在 shell 修改後，回到終端機畫面就會生效。
 

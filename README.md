@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/sticker/icon.svg" alt="Mio Terminal" width="120">
+<img src="docs/images/readme/icon.svg" alt="Mio Terminal" width="120">
 
 # Mio Terminal
 
@@ -9,10 +9,10 @@ runs with adb's `shell` permissions. It needs neither a computer nor root.
 
 **English** · [繁體中文](README_zh_Hant.md)
 
-[![Release: latest](docs/images/sticker/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
-[![Downloads: APK](docs/images/sticker/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
-[![License: MIT](docs/images/sticker/license.svg)](LICENSE)
-[![Android 11+, arm64-v8a](docs/images/sticker/android.svg)](#download)
+[![Release: latest](docs/images/readme/release.svg)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads: APK](docs/images/readme/downloads.svg)](https://github.com/ShingWong08/mio-terminal/releases)
+[![License: MIT](docs/images/readme/license.svg)](LICENSE)
+[![Android 11+, arm64-v8a](docs/images/readme/android.svg)](#download)
 
 [Download](#download) · [Usage](#usage) · [Build from source](#build-from-source) · [Design notes](docs/DESIGN.md)
 
@@ -43,11 +43,12 @@ runs with adb's `shell` permissions. It needs neither a computer nor root.
 
 ## Download
 
-Releases go to [GitHub Releases](https://github.com/ShingWong08/mio-terminal/releases). None has been published
-yet, so for now [build the APK from source](#build-from-source) and install it with
-`adb install -r app-release.apk`, or copy it to the phone and open it.
+Releases go to [GitHub Releases](https://github.com/ShingWong08/mio-terminal/releases). Mio Terminal is not on
+Google Play.
 
-Mio Terminal is not on Google Play.
+> [!NOTE]
+> No release has been published yet. Until then, [build the APK from source](#build-from-source) and install it
+> with `adb install -r app-release.apk`, or copy it to the phone and open it.
 
 | Requirement | Why |
 | --- | --- |
@@ -71,8 +72,9 @@ can switch it back on before connecting.
 
 **Coming from Self-ADB Terminal**
 
-Mio Terminal was called Self-ADB Terminal and now has a new application ID, `dev.shingwong08.mioterminal`. Android
-installs it as a separate app: pair again, and uninstall the old one when you no longer need it.
+> [!IMPORTANT]
+> Mio Terminal was called Self-ADB Terminal and now has a new application ID, `dev.shingwong08.mioterminal`.
+> Android installs it as a separate app: pair again, and uninstall the old one when you no longer need it.
 
 ## Usage
 
@@ -83,6 +85,11 @@ after connecting it works like on a computer:
 adb devices
 adb shell dumpsys battery
 ```
+
+> [!WARNING]
+> Commands run with adb's `shell` permissions. They can disable or remove system apps for your user
+> (`pm disable-user`, `pm uninstall --user 0`) and change system settings (`settings put`). Check what a command
+> does before you run it.
 
 **Configure in the text file.** Settings and `~/.config/mio-terminal/terminal.conf` are the same thing; the file
 lists every option with a comment. An edit made from a shell applies when you return to the terminal.

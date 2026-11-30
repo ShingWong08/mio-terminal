@@ -8,9 +8,9 @@ ARM64 Android 手機用的終端機。它透過「無線偵錯」連回手機自
 
 [English](README.md) · **繁體中文**
 
-[![Release](https://img.shields.io/github/v/release/ShingWong08/adb-shell-app?style=flat-square&label=release)](https://github.com/ShingWong08/adb-shell-app/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ShingWong08/adb-shell-app/total?style=flat-square&logo=github)](https://github.com/ShingWong08/adb-shell-app/releases)
-[![License](https://img.shields.io/github/license/ShingWong08/adb-shell-app?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/ShingWong08/mio-terminal?style=flat-square&label=release)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ShingWong08/mio-terminal/total?style=flat-square&logo=github)](https://github.com/ShingWong08/mio-terminal/releases)
+[![License](https://img.shields.io/github/license/ShingWong08/mio-terminal?style=flat-square)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-11%2B%20%C2%B7%20arm64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](#下載)
 
 [下載](#下載) · [使用](#使用) · [從原始碼編譯](#從原始碼編譯) · [設計說明](docs/DESIGN.md)
@@ -32,7 +32,7 @@ ARM64 Android 手機用的終端機。它透過「無線偵錯」連回手機自
 
 ## 下載
 
-正式版會放在 [GitHub Releases](https://github.com/ShingWong08/adb-shell-app/releases)。目前仍未發佈，請先[從原始碼編譯 APK](#從原始碼編譯)，再用 `adb install -r app-release.apk` 安裝，或者把檔案複製到手機直接打開。
+正式版會放在 [GitHub Releases](https://github.com/ShingWong08/mio-terminal/releases)。目前仍未發佈，請先[從原始碼編譯 APK](#從原始碼編譯)，再用 `adb install -r app-release.apk` 安裝，或者把檔案複製到手機直接打開。
 
 Mio Terminal 沒有上架 Google Play。
 
@@ -87,8 +87,8 @@ adb shell pm revoke dev.shingwong08.mioterminal android.permission.WRITE_SECURE_
 需要 JDK 17 或以上，以及 Android SDK 和以下套件，版本要完全一樣：`platforms;android-37.2`、`build-tools;37.0.0`、`ndk;30.0.16248370`、`cmake;4.1.2`。用環境變數 `ANDROID_HOME`，或者在專案資料夾的 `local.properties` 寫 `sdk.dir`，告訴 Gradle SDK 在哪裏。
 
 ```powershell
-git clone https://github.com/ShingWong08/adb-shell-app.git
-cd adb-shell-app
+git clone https://github.com/ShingWong08/mio-terminal.git
+cd mio-terminal
 powershell -ExecutionPolicy Bypass -File scripts\fetch-bundled-adb.ps1
 .\gradlew.bat testDebugUnitTest assembleRelease
 ```
@@ -105,12 +105,12 @@ powershell -ExecutionPolicy Bypass -File scripts\fetch-bundled-adb.ps1
 
 ## 支援
 
-錯誤報告和功能建議請到 [GitHub Issues](https://github.com/ShingWong08/adb-shell-app/issues)。終端機出問題時，請附上選單裏「診斷資訊」→「複製」的報告，內容包括裝置、adb、分頁的程序和最後的輸出。
+錯誤報告和功能建議請到 [GitHub Issues](https://github.com/ShingWong08/mio-terminal/issues)。終端機出問題時，請附上選單裏「診斷資訊」→「複製」的報告，內容包括裝置、adb、分頁的程序和最後的輸出。
 
-<a href="https://star-history.com/#ShingWong08/adb-shell-app&Date">
+<a href="https://star-history.com/#ShingWong08/mio-terminal&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ShingWong08/adb-shell-app&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=ShingWong08/adb-shell-app&type=Date" width="640">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ShingWong08/mio-terminal&type=Date&theme=dark">
+    <img alt="Star history" src="https://api.star-history.com/svg?repos=ShingWong08/mio-terminal&type=Date" width="640">
   </picture>
 </a>
 

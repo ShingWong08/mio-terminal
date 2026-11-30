@@ -9,9 +9,9 @@ runs with adb's `shell` permissions. It needs neither a computer nor root.
 
 **English** · [繁體中文](README_zh_Hant.md)
 
-[![Release](https://img.shields.io/github/v/release/ShingWong08/adb-shell-app?style=flat-square&label=release)](https://github.com/ShingWong08/adb-shell-app/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ShingWong08/adb-shell-app/total?style=flat-square&logo=github)](https://github.com/ShingWong08/adb-shell-app/releases)
-[![License](https://img.shields.io/github/license/ShingWong08/adb-shell-app?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/ShingWong08/mio-terminal?style=flat-square&label=release)](https://github.com/ShingWong08/mio-terminal/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ShingWong08/mio-terminal/total?style=flat-square&logo=github)](https://github.com/ShingWong08/mio-terminal/releases)
+[![License](https://img.shields.io/github/license/ShingWong08/mio-terminal?style=flat-square)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-11%2B%20%C2%B7%20arm64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white)](#download)
 
 [Download](#download) · [Usage](#usage) · [Build from source](#build-from-source) · [Design notes](docs/DESIGN.md)
@@ -43,7 +43,7 @@ runs with adb's `shell` permissions. It needs neither a computer nor root.
 
 ## Download
 
-Releases go to [GitHub Releases](https://github.com/ShingWong08/adb-shell-app/releases). None has been published
+Releases go to [GitHub Releases](https://github.com/ShingWong08/mio-terminal/releases). None has been published
 yet, so for now [build the APK from source](#build-from-source) and install it with
 `adb install -r app-release.apk`, or copy it to the phone and open it.
 
@@ -110,8 +110,8 @@ You need JDK 17 or later and the Android SDK with these exact packages: `platfor
 `sdk.dir` in a `local.properties` file in the project folder.
 
 ```powershell
-git clone https://github.com/ShingWong08/adb-shell-app.git
-cd adb-shell-app
+git clone https://github.com/ShingWong08/mio-terminal.git
+cd mio-terminal
 powershell -ExecutionPolicy Bypass -File scripts\fetch-bundled-adb.ps1
 .\gradlew.bat testDebugUnitTest assembleRelease
 ```
@@ -132,14 +132,14 @@ delete the downloaded adb.
 
 ## Support
 
-Bugs and feature requests go to [GitHub Issues](https://github.com/ShingWong08/adb-shell-app/issues). For a
+Bugs and feature requests go to [GitHub Issues](https://github.com/ShingWong08/mio-terminal/issues). For a
 terminal problem, attach the report from the menu: **Diagnostics**, then **Copy**. It lists the device, adb, the
 session's processes and its last output.
 
-<a href="https://star-history.com/#ShingWong08/adb-shell-app&Date">
+<a href="https://star-history.com/#ShingWong08/mio-terminal&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ShingWong08/adb-shell-app&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=ShingWong08/adb-shell-app&type=Date" width="640">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ShingWong08/mio-terminal&type=Date&theme=dark">
+    <img alt="Star history" src="https://api.star-history.com/svg?repos=ShingWong08/mio-terminal&type=Date" width="640">
   </picture>
 </a>
 
